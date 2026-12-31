@@ -1,0 +1,16 @@
+{
+  "name": "brandmate",
+  "owner": { "name": "BrandMate (Jilla Ventures)", "url": "https://brandmate.ai/in" },
+  "metadata": { "description": "BrandMate plugins for shop owners in India." },
+  "plugins": [
+    {
+      "name": "brandmate-grow",
+      "source": "./brandmate-grow",
+      "description": "Ask about your shop's Google report, scans, offers, offer codes and customers, and mark offer codes used at the counter.",
+      "version": "1.0.0",
+      "homepage": "https://brandmate.ai/in",
+      "license": "MIT",
+      "keywords": ["local business", "google business profile", "offers", "india"]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "brandmate-grow",
+  "version": "1.0.0",
+  "description": "BrandMate Grow for shop owners in India: ask about your shop's Google report, QR scans, weekly offers, offer codes, joined customers and WhatsApp credits, and mark a customer's offer code used at the counter.",
+  "author": {
+    "name": "BrandMate (Jilla Ventures)",
+    "url": "https://brandmate.ai/in"
+  },
+  "homepage": "https://brandmate.ai/in",
+  "license": "MIT",
+  "keywords": ["local business", "google business profile", "offers", "loyalty", "india", "whatsapp"]
+}

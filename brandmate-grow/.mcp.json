@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "brandmate-grow": {
+      "type": "http",
+      "url": "https://my.brandmate.ai/mcp"
+    }
+  }
+}
