@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jilla-mds/brandmate-grow",
+  "title": "BrandMate Grow",
+  "description": "For BrandMate shop owners in India: Google report, QR scans, offers, offer codes and customers.",
+  "repository": {
+    "url": "https://github.com/jilla-mds/brandmate-grow",
+    "source": "github",
+    "id": "1519088806"
+  },
+  "websiteUrl": "https://brandmate.ai/in",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://my.brandmate.ai/mcp"
+    }
+  ]
+}
