@@ -8,5 +8,13 @@
   },
   "homepage": "https://brandmate.ai/in",
   "license": "MIT",
-  "keywords": ["local business", "google business profile", "offers", "loyalty", "india", "whatsapp"]
+  "keywords": [
+    "local business",
+    "google business profile",
+    "offers",
+    "loyalty",
+    "india",
+    "whatsapp"
+  ],
+  "privacyPolicyUrl": "https://brandmate.ai/privacy#ai-apps"
 }
